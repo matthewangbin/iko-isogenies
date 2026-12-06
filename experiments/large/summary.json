@@ -1,0 +1,98 @@
+[
+  {
+    "p_bits": 127,
+    "kind": "fixed",
+    "count": 20,
+    "median_ms": 12.59,
+    "N_bits": 128
+  },
+  {
+    "p_bits": 127,
+    "kind": "general",
+    "count": 4,
+    "median_ms": 1093.887,
+    "below_p": 4,
+    "below_p_3_4": 0,
+    "ratio_min": 0.03313237927433769,
+    "ratio_max": 0.20791046737966248,
+    "reduction_ms": 14.514,
+    "search_ms": 1079.74
+  },
+  {
+    "p_bits": 127,
+    "kind": "square",
+    "count": 4,
+    "median_ms": 205.214,
+    "below_p": 4,
+    "below_p_3_4": 0,
+    "ratio_min": 0.08166613044827498,
+    "ratio_max": 0.31374516882463327,
+    "reduction_ms": 7.905,
+    "search_ms": 199.44,
+    "jacobian_targets": 4
+  },
+  {
+    "p_bits": 256,
+    "kind": "fixed",
+    "count": 20,
+    "median_ms": 80.914,
+    "N_bits": 255
+  },
+  {
+    "p_bits": 256,
+    "kind": "general",
+    "count": 4,
+    "median_ms": 2270.953,
+    "below_p": 4,
+    "below_p_3_4": 0,
+    "ratio_min": 0.08099692715444123,
+    "ratio_max": 0.15847832382332608,
+    "reduction_ms": 9.176,
+    "search_ms": 2263.614
+  },
+  {
+    "p_bits": 256,
+    "kind": "square",
+    "count": 4,
+    "median_ms": 283.181,
+    "below_p": 4,
+    "below_p_3_4": 0,
+    "ratio_min": 0.10509276851548852,
+    "ratio_max": 0.2636197023597978,
+    "reduction_ms": 6.819,
+    "search_ms": 274.157,
+    "jacobian_targets": 4
+  },
+  {
+    "p_bits": 521,
+    "kind": "fixed",
+    "count": 20,
+    "median_ms": 252.055,
+    "N_bits": 512
+  },
+  {
+    "p_bits": 521,
+    "kind": "general",
+    "count": 4,
+    "median_ms": 6545.68,
+    "below_p": 4,
+    "below_p_3_4": 0,
+    "ratio_min": 0.06607002630650283,
+    "ratio_max": 0.20353738039972485,
+    "reduction_ms": 15.614,
+    "search_ms": 6530.066
+  },
+  {
+    "p_bits": 521,
+    "kind": "square",
+    "count": 4,
+    "median_ms": 554.505,
+    "below_p": 4,
+    "below_p_3_4": 0,
+    "ratio_min": 0.07868223547380268,
+    "ratio_max": 0.31988865992247384,
+    "reduction_ms": 10.095,
+    "search_ms": 541.679,
+    "jacobian_targets": 4
+  }
+]
